@@ -1,0 +1,12 @@
+---
+description: Live barcode lookup path (Supabase then Open Food Facts)
+alwaysApply: true
+---
+
+# Product lookup
+
+Live path only: **barcode → Supabase `products` (exact) → Open Food Facts exact barcode** if stale/missing → classify ingredients vs allergen aliases.
+
+- Typed input in scan is **digits** (barcode), not product name. There is no name/fuzzy search API or UI.
+- OFF does not fix spelling. `whole_word` means ingredient alias matching (`egg` ≠ `eggplant`), not product search.
+- OCR `/api/panel` classifies panel text; it does not query the product DB or OFF.

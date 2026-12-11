@@ -1,0 +1,12 @@
+---
+description: Foodwise identity, ports, and separation from DPOB
+alwaysApply: true
+---
+
+# Foodwise project (not DPOB)
+
+- This checkout is **Foodwise** (`jweaver95/foodwise`) only. Never mix Downtown Partnership of Baltimore (`dpob-new-website` / DPOB Project) work here.
+- Local prefer **`:3001`**. DPOB uses **`:3000`** — do not take port 3000 when both run on the same Mac.
+- Live: `https://foodwise-mu.vercel.app`. Vercel: `gdiconnect/foodwise` (not the older `foodwise.vercel.app` SPA).
+- Competition win (2026-11 / Dec): first place vs 12 groups — treat demo reliability as the quality bar.
+- Prefer Mac self-hosted worker on this checkout for localhost iteration.
