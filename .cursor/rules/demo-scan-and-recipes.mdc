@@ -1,0 +1,15 @@
+---
+description: Demo 5-scan gate and Approved Dishes recipe source rule
+alwaysApply: true
+---
+
+# Demo scan gate
+
+- Applies only when household `source === "demo"`. Cap **5** live `/api/lookup` + `/api/panel` product returns.
+- Local sample aisle uncapped; signed-in/local profiles uncapped. After 5 → `/account`.
+- Persist via `localStorage` `foodwise-demo-db-scans-v1` and cookie `fw_demo_db_scans` (higher count wins). Household reset does not clear.
+
+# Cookbook recipes
+
+- Fill Approved Dishes from client PDFs/menus only. Do not invent recipe ingredients or steps.
+- PR #1 merged cookbook expansions; PR #2 merged the demo scan cap.
